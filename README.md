@@ -79,7 +79,7 @@ Default user is ``admin`` and pass ``admin`` can be changed in the environment
 variables or db container configuration.
 
 ### Build/CLI Container
-One of the main priciples of Octane is to minimize the number of tools installed
+One of the main principles of Octane is to minimize the number of tools installed
 on your local computer (only Composer) and instead perform most tasks within a 
 docker "build" container that contains all the tools.
 
